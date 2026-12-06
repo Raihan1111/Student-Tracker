@@ -1,0 +1,36 @@
+STUDENT PERFORMANCE REPORTStudent ID: 10
+Name: Rahul
+Course: Data Science
+Python: 98.0
+SQL: 75.0
+Statistics: 85.0
+Total Marks: 258.0
+Percentage: 86.00%
+Grade: B
+Result: Pass
+Attendance: 95.0%
+Assessment Eligibility: Eligible for assesment
+Student ID: 11
+Name: Priya
+Course: Data Analytics
+Python: 85.0
+SQL: 86.0
+Statistics: 87.0
+Total Marks: 258.0
+Percentage: 86.00%
+Grade: B
+Result: Pass
+Attendance: 96.0%
+Assessment Eligibility: Eligible for assesment
+Student ID: 12
+Name: Riya
+Course: Django
+Python: 90.0
+SQL: 91.0
+Statistics: 92.0
+Total Marks: 273.0
+Percentage: 91.00%
+Grade: A
+Result: Pass
+Attendance: 99.0%
+Assessment Eligibility: Eligible for assesment
